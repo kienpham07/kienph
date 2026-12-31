@@ -4,6 +4,7 @@ import { PROFILE } from '../data/profile';
 export function QuoteSection() {
   const sectionRef = useRef<HTMLDivElement | null>(null);
   const textRefs = useRef<(HTMLSpanElement | null)[]>([]);
+  const authorRef = useRef<HTMLParagraphElement | null>(null);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -28,6 +29,15 @@ export function QuoteSection() {
           ref.style.color = 'rgba(255, 255, 255, 0.1)';
         }
       });
+      if (authorRef.current) {
+        if (progress >= 0.72) {
+          authorRef.current.style.opacity = '1';
+          authorRef.current.style.color = 'rgb(244, 246, 251)';
+        } else {
+          authorRef.current.style.opacity = '0.3';
+          authorRef.current.style.color = 'rgba(255, 255, 255, 0.1)';
+        }
+      }
     };
 
     window.addEventListener('scroll', handleScroll, { passive: true });
@@ -51,6 +61,13 @@ export function QuoteSection() {
               {part}
             </span>
           ))}
+          <p
+            ref={authorRef}
+            className="mt-8 font-mono text-lg md:text-xl font-normal transition-all duration-700"
+            style={{ opacity: 0.3, color: 'rgba(244, 246, 251, 0.3)' }}
+          >
+            - Mahatma Gandhi
+          </p>
         </div>
       </div>
     </div>

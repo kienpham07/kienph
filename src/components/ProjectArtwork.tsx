@@ -17,7 +17,7 @@ export function ProjectArtwork({ project, className = '' }: ProjectArtworkProps)
           className={`relative w-full h-full bg-gradient-to-br from-[#1a172b] via-[#141222] to-[#0c0a15] overflow-hidden ${className}`}
         >
           <div className="absolute -bottom-16 -right-12 w-64 h-64 rounded-full bg-[#00ff99]/20 blur-3xl" />
-          <div className="absolute inset-x-6 bottom-8 rounded-2xl border border-white/10 bg-[#1f1c32]/90 p-4 shadow-2xl">
+          <div className="absolute inset-x-6 bottom-4 rounded-2xl border border-white/10 bg-[#1f1c32]/90 p-4 shadow-2xl">
             <div className="flex items-center justify-between mb-3">
               <span className="font-mono text-[10px] uppercase tracking-wider text-[#9FA3B8]">
                 Stock Queue
@@ -64,7 +64,7 @@ export function ProjectArtwork({ project, className = '' }: ProjectArtworkProps)
           className={`relative w-full h-full bg-gradient-to-br from-[#1c1a2e] via-[#141222] to-[#0c0a15] overflow-hidden ${className}`}
         >
           <div className="absolute top-1/3 left-1/2 -translate-x-1/2 w-56 h-56 rounded-full bg-[#FFBD2E]/15 blur-3xl" />
-          <div className="absolute inset-x-6 bottom-8 rounded-2xl border border-white/10 bg-[#171526]/90 p-4">
+          <div className="absolute inset-x-6 bottom-4 rounded-2xl border border-white/10 bg-[#171526]/90 p-4">
             <div className="flex items-end justify-between gap-2 h-28 pt-2">
               {[38, 62, 48, 79, 58, 92, 74, 86].map((bar, idx) => (
                 <div
@@ -94,7 +94,7 @@ export function ProjectArtwork({ project, className = '' }: ProjectArtworkProps)
           className={`relative w-full h-full bg-gradient-to-br from-[#132224] via-[#121722] to-[#0c0a15] overflow-hidden ${className}`}
         >
           <div className="absolute bottom-6 left-1/2 -translate-x-1/2 w-56 h-56 rounded-full bg-[#27C93F]/15 blur-3xl" />
-          <div className="absolute inset-x-6 bottom-8 space-y-2.5">
+          <div className="absolute inset-x-6 bottom-4 space-y-2.5">
             {['lecture_01_intro.pptx', 'week_04_notes.md', 'final_digest.pdf'].map((file, idx) => (
               <div
                 key={file}
@@ -120,7 +120,7 @@ export function ProjectArtwork({ project, className = '' }: ProjectArtworkProps)
           className={`relative w-full h-full bg-gradient-to-br from-[#152126] via-[#131222] to-[#0c0a15] overflow-hidden ${className}`}
         >
           <div className="absolute bottom-10 right-4 w-56 h-56 rounded-full bg-[#00ff99]/25 blur-3xl" />
-          <div className="absolute inset-x-6 bottom-8 space-y-3">
+          <div className="absolute inset-x-6 bottom-4 space-y-3">
             <div className="ml-6 rounded-2xl rounded-br-sm bg-[#221f36] border border-white/10 px-3.5 py-2.5 font-mono text-[11px] text-[#F4F6FB]">
               Summarize section 3.2 citations
             </div>
@@ -147,7 +147,7 @@ export function ProjectArtwork({ project, className = '' }: ProjectArtworkProps)
           className={`relative w-full h-full bg-gradient-to-br from-[#1d1828] via-[#141222] to-[#0c0a15] overflow-hidden ${className}`}
         >
           <div className="absolute bottom-12 left-6 w-52 h-52 rounded-full bg-[#FF5F56]/20 blur-3xl" />
-          <div className="absolute inset-x-6 bottom-8 rounded-2xl border border-white/10 bg-[#171526]/90 p-4">
+          <div className="absolute inset-x-6 bottom-4 rounded-2xl border border-white/10 bg-[#171526]/90 p-4">
             <div className="flex items-center justify-between mb-3 font-mono text-[10px]">
               <span className="text-[#9FA3B8]">api-gateway</span>
               <span className="text-[#27C93F]">99.98%</span>

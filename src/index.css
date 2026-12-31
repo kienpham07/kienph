@@ -121,8 +121,72 @@
   display: block;
 }
 
+@keyframes avatar-ring-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.avatar-ring-rotate {
+  transform-origin: 50% 50%;
+  will-change: transform;
+  animation: avatar-ring-spin 18s linear infinite;
+}
+
+/* Left-to-right mint highlight wipe with mid-character dark text split */
+.wipe-heading {
+  position: relative;
+  display: inline-block;
+  margin-inline: -0.14em;
+  cursor: pointer;
+}
+
+.wipe-heading-base {
+  display: block;
+  color: #F4F6FB;
+  padding-inline: 0.14em;
+  padding-block: 0.04em;
+  transition: color 360ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.wipe-heading:hover .wipe-heading-base,
+.wipe-heading:focus-visible .wipe-heading-base {
+  color: #1f6b53;
+}
+
+.wipe-heading-fill {
+  position: absolute;
+  inset: 0;
+  display: block;
+  background-color: #00ff99;
+  color: #100e1b;
+  padding-inline: 0.14em;
+  padding-block: 0.04em;
+  white-space: nowrap;
+  clip-path: inset(0 100% 0 0);
+  transition: clip-path 460ms cubic-bezier(0.65, 0, 0.35, 1);
+  pointer-events: none;
+}
+
+.wipe-heading:hover .wipe-heading-fill,
+.wipe-heading:focus-visible .wipe-heading-fill {
+  clip-path: inset(0 0% 0 0);
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+
+  .avatar-ring-rotate {
+    animation: none;
+  }
+
+  .wipe-heading-base,
+  .wipe-heading-fill {
+    transition: none;
   }
 }

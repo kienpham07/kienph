@@ -60,7 +60,7 @@ export function Header() {
           ? 'bg-[#00ff99] text-[#100e1b]'
           : ''
         : active
-          ? 'text-[#00ff99]'
+          ? 'text-[#00ff99] hover:text-[#100e1b]'
           : '';
 
       if (link.to === '/#about') {

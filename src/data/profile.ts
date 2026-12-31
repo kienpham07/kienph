@@ -36,9 +36,9 @@ export const PROFILE = {
   firstName: 'Kien',
   fullName: 'Kien Pham',
   roleInProgress: 'Software Development',
-  currentFocus: 'Full-Stack Web Developer',
-  location: 'Melbourne, Australia',
-  email: 'hello@kienpham.dev',
+  currentFocus: 'DevOps Engineer',
+  location: 'Tampa, Florida',
+  email: 'kienph.work@gmail.com',
   motto: 'CODE.EAT.SLEEP.REPEAT',
   availability: 'Open to software engineering roles & collaborations',
   greetings: [
@@ -100,19 +100,27 @@ export const PROFILE = {
   skillGroups: [
     {
       category: 'Languages',
-      items: ['TypeScript', 'JavaScript', 'Python', 'Java', 'C', 'SQL', 'HTML / CSS'],
+      items: ['Golang', 'Java', 'Python', 'Bash', 'SQL', 'JavaScript', 'C'],
     },
     {
-      category: 'Web & Frameworks',
-      items: ['React', 'Next.js', 'Vite', 'Tailwind CSS', 'Node.js', 'Express', 'REST APIs'],
+      category: 'Frameworks & Databases',
+      items: ['Go Gin HTTP', 'Go JWT', 'Java Swing', 'PostgreSQL', 'DynamoDB', 'Redis'],
     },
     {
-      category: 'Data & AI / ML',
-      items: ['PostgreSQL', 'scikit-learn', 'pandas', 'RAG Pipelines', 'Vector Search', 'Matplotlib'],
-    },
-    {
-      category: 'Tooling & Practices',
-      items: ['Git', 'Docker', 'Linux', 'Figma', 'CI/CD', 'Testing', 'Accessibility'],
+      category: 'DevOps & Cloud',
+      items: [
+        'Docker',
+        'Git',
+        'CI/CD',
+        'Linux',
+        'AWS (RDS, EC2, S3, Lambda)',
+        'Terraform',
+        'GitHub Actions',
+        'Ansible',
+        'Grafana',
+        'Prometheus',
+        'Postman',
+      ],
     },
   ] satisfies SkillGroup[],
   education: [
