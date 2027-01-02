@@ -1,4 +1,4 @@
-export type ProjectCategory = 'Web Dev' | 'AI / ML' | 'Automation' | 'Systems';
+export type ProjectCategory = 'Backend' | 'Cloud / DevOps' | 'Automation' | 'Systems';
 
 export interface ProjectItem {
   slug: string;
@@ -11,14 +11,8 @@ export interface ProjectItem {
   tech: string[];
   githubUrl: string;
   liveUrl?: string;
-  visualVariant: 'pantry' | 'books' | 'pdf' | 'rag' | 'telemetry' | 'design';
+  visualVariant: 'api' | 'infra' | 'pipeline' | 'telemetry';
   accent: string;
-}
-
-export interface TimelineEntry {
-  title: string;
-  subtitle: string;
-  items: { icon: string; text: string }[];
 }
 
 export interface SkillGroup {
@@ -28,7 +22,7 @@ export interface SkillGroup {
 
 /**
  * Single source of truth for all personal portfolio content.
- * Edit this file to customize names, bio, timeline, projects, and links.
+ * Edit this file to customize your bio, projects, skills, and links.
  */
 export const PROFILE = {
   brandShort: 'KP',
@@ -39,7 +33,6 @@ export const PROFILE = {
   currentFocus: 'DevOps Engineer',
   location: 'Tampa, Florida',
   email: 'kienph.work@gmail.com',
-  motto: 'CODE.EAT.SLEEP.REPEAT',
   availability: 'Open to software engineering roles & collaborations',
   greetings: [
     'Hello!',
@@ -68,35 +61,6 @@ export const PROFILE = {
     'even if I may not have it at the beginning."',
   ],
   quoteAttribution: '— Mahatma Gandhi',
-  timeline: [
-    {
-      title: '2025 - Present',
-      subtitle: 'Building production web apps & exploring applied AI',
-      items: [
-        { icon: '💼', text: 'Software Developer Intern shipping customer-facing full-stack features' },
-        { icon: '🧠', text: 'Designing retrieval-augmented workflows and evaluation harnesses' },
-        { icon: '🎓', text: 'Completing Bachelor of Science in Computing & Software Systems' },
-      ],
-    },
-    {
-      title: '2023 - 2024',
-      subtitle: 'Went deep into computer science fundamentals & systems',
-      items: [
-        { icon: '🧮', text: 'Sharpened data structures, algorithms, and complexity analysis' },
-        { icon: '🔐', text: 'Explored data privacy, noise injection, and machine learning pipelines' },
-        { icon: '🤝', text: 'Collaborated in agile student teams to ship real nonprofit web tools' },
-      ],
-    },
-    {
-      title: '2022',
-      subtitle: 'Started writing code and never looked back',
-      items: [
-        { icon: '👨🏻‍💻', text: 'Wrote my first programs in Python and C from scratch' },
-        { icon: '🚀', text: 'Built small automation scripts to eliminate repetitive coursework tasks' },
-        { icon: '☕', text: 'Discovered a strong preference for clean interfaces and sharp coffee' },
-      ],
-    },
-  ] satisfies TimelineEntry[],
   skillGroups: [
     {
       category: 'Languages',
@@ -123,110 +87,76 @@ export const PROFILE = {
       ],
     },
   ] satisfies SkillGroup[],
-  education: [
-    {
-      period: '2022 — 2025',
-      title: 'B.Sc. in Computing & Software Systems',
-      org: 'University of Technology',
-      detail: 'Focus on Software Engineering, Algorithms, Machine Learning, and Database Systems.',
-    },
-    {
-      period: '2025',
-      title: 'Software Developer Intern',
-      org: 'Acme Digital Studio',
-      detail: 'Built responsive dashboards, refactored API endpoints, and automated QA smoke tests.',
-    },
-  ],
   projects: [
     {
-      slug: 'medical-pantry',
-      title: 'Medical Pantry',
-      category: 'Web Dev',
-      year: '2025',
-      tagline: 'Inventory & donation routing platform for surplus medical supplies.',
+      slug: 'project-one',
+      title: 'Project One',
+      category: 'Backend',
+      year: '2026',
+      tagline: 'Replace with a short one-line summary of your backend or API project.',
       description:
-        'A full-stack web platform helping volunteer coordinators track incoming medical donations, categorize sterile stock levels, and match supplies with partner clinics without spreadsheet bottlenecks.',
+        'Placeholder entry. Update src/data/profile.ts with the problem you solved, architecture decisions, and key outcomes.',
       highlights: [
-        'Role-based dashboards for warehouse volunteers and clinic partners',
-        'Real-time search, expiry alerts, and low-stock filtering',
-        'Accessible responsive interface tested on tablets and mobile devices',
+        'Add a key feature or engineering highlight',
+        'Add a measurable result or performance detail',
+        'Add how you tested, deployed, or monitored it',
       ],
-      tech: ['React', 'TypeScript', 'Node.js', 'PostgreSQL', 'Tailwind CSS'],
-      githubUrl: 'https://github.com',
-      liveUrl: 'https://example.com',
-      visualVariant: 'pantry',
+      tech: ['Golang', 'PostgreSQL', 'Redis', 'Docker'],
+      githubUrl: 'https://github.com/kienpham07',
+      visualVariant: 'api',
       accent: '#00ff99',
     },
     {
-      slug: 'book-popularity-prediction',
-      title: 'Book Popularity Prediction',
-      category: 'AI / ML',
-      year: '2024',
-      tagline: 'Machine learning pipeline predicting reader demand from metadata & reviews.',
+      slug: 'project-two',
+      title: 'Project Two',
+      category: 'Cloud / DevOps',
+      year: '2026',
+      tagline: 'Replace with a short one-line summary of your cloud or infrastructure project.',
       description:
-        'End-to-end exploratory analysis and supervised learning model trained on thousands of catalog records to predict bestseller likelihood and surface key factors driving long-tail reader engagement.',
+        'Placeholder entry. Update src/data/profile.ts with your AWS architecture, Infrastructure as Code modules, and deployment setup.',
       highlights: [
-        'Feature engineering across genre embeddings, author history, and review velocity',
-        'Compared logistic regression, random forests, and gradient boosting via cross-validation',
-        'Interactive diagnostic charts visualizing precision-recall trade-offs',
+        'Add your infrastructure or provisioning highlight',
+        'Add security, networking, or scaling details',
+        'Add cost or reliability improvements',
       ],
-      tech: ['Python', 'pandas', 'scikit-learn', 'Jupyter', 'Matplotlib'],
-      githubUrl: 'https://github.com',
-      visualVariant: 'books',
-      accent: '#FFBD2E',
+      tech: ['Terraform', 'AWS', 'Docker', 'Linux'],
+      githubUrl: 'https://github.com/kienpham07',
+      visualVariant: 'infra',
+      accent: '#38BDF8',
     },
     {
-      slug: 'hmu-2pdf',
-      title: 'DocuFlow 2PDF',
+      slug: 'project-three',
+      title: 'Project Three',
       category: 'Automation',
-      year: '2024',
-      tagline: 'CLI and desktop automation converting messy course decks into clean PDFs.',
-      description:
-        'A lightweight automation utility built to batch-convert lecture slides, markdown notes, and mixed document bundles into consistently formatted, bookmarked PDFs in seconds.',
-      highlights: [
-        'Parallel batch queue processing dozens of files with progress indicators',
-        'Automatic table-of-contents generation and page margin normalization',
-        'Zero-config CLI presets for study notes, reports, and archival exports',
-      ],
-      tech: ['Python', 'Playwright', 'Typer', 'FFmpeg', 'Shell'],
-      githubUrl: 'https://github.com',
-      visualVariant: 'pdf',
-      accent: '#27C93F',
-    },
-    {
-      slug: 'rag-ai-assistant',
-      title: 'RAG-AI Personal Assistant',
-      category: 'AI / ML',
       year: '2025',
-      tagline: 'Grounded knowledge assistant answering questions directly from your notes.',
+      tagline: 'Replace with a short one-line summary of your CI/CD or automation project.',
       description:
-        'A private retrieval-augmented generation workspace that indexes local PDFs, markdown journals, and code snippets so every answer cites the exact paragraph it came from.',
+        'Placeholder entry. Update src/data/profile.ts with how you automated builds, tests, releases, or server configuration.',
       highlights: [
-        'Hybrid semantic + keyword chunk retrieval to minimize hallucinated answers',
-        'Inline source citations linking straight back to the originating document',
-        'Streaming chat UI with conversation history and prompt presets',
+        'Add workflow or pipeline trigger details',
+        'Add configuration management or scripting highlights',
+        'Add time saved or manual steps eliminated',
       ],
-      tech: ['TypeScript', 'Python', 'FastAPI', 'Vector DB', 'React'],
-      githubUrl: 'https://github.com',
-      visualVariant: 'rag',
+      tech: ['GitHub Actions', 'Ansible', 'Bash', 'Python'],
+      githubUrl: 'https://github.com/kienpham07',
+      visualVariant: 'pipeline',
       accent: '#00ff99',
     },
     {
-      slug: 'pulse-metrics',
-      title: 'Pulse Metrics Board',
+      slug: 'project-four',
+      title: 'Project Four',
       category: 'Systems',
-      year: '2024',
-      tagline: 'Real-time service latency and error budget monitor for small teams.',
+      year: '2025',
+      tagline: 'Replace with a short one-line summary of your monitoring or observability project.',
       description:
-        'A minimal observability dashboard that turns noisy structured logs into readable uptime strips, p95 latency trends, and instant Slack alert previews.',
+        'Placeholder entry. Update src/data/profile.ts with metrics collected, dashboards built, and alerting setup.',
       highlights: [
-        'Compact canvas sparklines rendering thousands of data points smoothly',
-        'Configurable threshold alerts with deduplication windows',
-        'Dark-first visual hierarchy optimized for low-light monitoring',
+        'Add metrics, logs, or tracing integration details',
+        'Add dashboard or alerting highlights',
+        'Add reliability or incident-response impact',
       ],
-      tech: ['Go', 'TypeScript', 'React', 'Redis', 'Docker'],
-      githubUrl: 'https://github.com',
-      liveUrl: 'https://example.com',
+      tech: ['Prometheus', 'Grafana', 'Docker', 'Linux'],
+      githubUrl: 'https://github.com/kienpham07',
       visualVariant: 'telemetry',
       accent: '#FF5F56',
     },
